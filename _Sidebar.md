@@ -1,3 +1,6 @@
+## Background
+[[Background]]
+
 ## Competition
 [[Round 1]]
 
