@@ -1,1 +1,1 @@
-The first round of the modelling competition was launched in 2016.
+The first round of the predictive modelling competition was [launched in 2016](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/421).
