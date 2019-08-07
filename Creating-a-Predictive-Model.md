@@ -1,4 +1,17 @@
-In 2015, Murray Robertson made the first, informal attempt ([here](http://malaria.ourexperiment.org/uri/800) and [here](http://malaria.ourexperiment.org/uri/801)) to create a pharmacophore model based on known active and inactive compounds from the MMV Malaria Box.
+As a means to aid the design of future Series 4 compounds, Dr. Murray Robertson made an [informal attempt](http://malaria.ourexperiment.org/pharmacophore_modelling_/7971/post.html) to create a pharmacophore model based on the 28 compounds that were found to cause disruption against Na<sup>+</sup> regulation in <I>Pf</I>ATP4. Murray used [Discovery Studio](https://www.3dsbiovia.com/products/collaborative-science/biovia-discovery-studio/) from Accelrys (now BIOVIA) to screen the 28 compounds using the Common Feature Pharmacophore Generation protocol, producing 10 four-feature models. These were narrowed down based on poses and score to one model that was developed further (Figure 4).
+
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/4-feature.png" align="centre" height="35%" width="35%"> </img>
+
+**Figure 4: The four-feature model chosen for further development.**
+
+The 28 compounds were then aligned in the model to create a shape feature that could be used to manually predict the shape of the active site (Figure 5). Exclusion features were then added in areas where high scoring, inactive ligands penetrated out of this shape.
+
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Fine%20Tuning.png" align="centre" height="45%" width="45%"> </img>
+
+**Figure 5: Fine tuning the model.** (A) Overlay of the 28 active compounds. (B) Shape feature based on the overlay. (C) High scoring, inactive ligands penetrating out of the shape feature. (D) Exclusion features indicated as grey spheres.
+
+This model was then [used to screen](http://malaria.ourexperiment.org/pharmacophore_modelling_/12498/post.html) the Maybridge library of compounds to identify a small and diverse selection of molecules to evaluate in the <I>Pf</I>ATP4 assay.
+
 
 Unfortunately, this initial attempt was unsuccessful at predicting compounds with poor correlation between the predictions and the experimental ion regulation data.
 
