@@ -10,9 +10,10 @@ The 28 compounds were then aligned in the model to create a shape feature that c
 
 **Figure 5: Fine tuning the model.** (A) Overlay of the 28 active compounds. (B) Shape feature based on the overlay. (C) High scoring, inactive ligands penetrating out of the shape feature. (D) Exclusion features indicated as grey spheres.
 
-This model was then [used to screen](http://malaria.ourexperiment.org/pharmacophore_modelling_/12498/post.html) the Maybridge library of compounds to identify a small and diverse selection of molecules to evaluate in the <I>Pf</I>ATP4 assay.
+Unfortunately, when this model was applied to the set of compounds evaluated for ion regulation activity in 2014, the predictions were found to correlate poorly with the experimental results (Figure 6). It was thought this was due to the model not taking into account overlapping binding sites or compound chirality.
 
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Murray%20Model.png" align="centre" height="50%" width="50%"> </img>
 
-Unfortunately, this initial attempt was unsuccessful at predicting compounds with poor correlation between the predictions and the experimental ion regulation data.
+**Figure 6: Poor correlation was seen between the prediction and experimental data.**
 
-It was thought this was due to the model not taking into account overlapping binding sites or compound chirality.
+This model was also [used to screen](http://malaria.ourexperiment.org/pharmacophore_modelling_/12498/post.html) the [Maybridge library of compounds](https://www.maybridge.com/portal/alias__Rainbow/lang__en/tabID__146/DesktopDefault.aspx) to identify a small and diverse selection of molecules to evaluate in the <I>Pf</I>ATP4 assay. The results were manually filtered based on fit value, pose, shape, fit with "cavity feature" and diversity to give a final selection of 18 compounds with fit values between 3.88 and 3.66. These hits were never followed up.
