@@ -12,7 +12,7 @@ The 28 compounds were then aligned in the model to create a shape feature that c
 
 Unfortunately, when this model was applied to the set of compounds evaluated for ion regulation activity in 2014, the predictions were found to correlate poorly with the experimental results (Figure 6). It was thought this was due to the model not taking into account overlapping binding sites or compound chirality.
 
-<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Murray%20Model.png" align="centre" height="50%" width="50%"> </img>
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Murray%20Model.png" align="centre" height="55%" width="55%"> </img>
 
 **Figure 6: Poor correlation was seen between the prediction and experimental data.**
 
