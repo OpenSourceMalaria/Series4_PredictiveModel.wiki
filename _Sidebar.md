@@ -1,5 +1,5 @@
 ## Background
-[[PfATP4 & Series 4]]
+[[PfATP4 and Series 4]]
 
 [[The First Attempt]]
 
