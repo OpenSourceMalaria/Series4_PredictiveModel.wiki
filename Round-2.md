@@ -1,0 +1,1 @@
+Round 2 of the predictive modelling competition was launched in 2019.
