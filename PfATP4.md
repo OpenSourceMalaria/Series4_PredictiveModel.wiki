@@ -1,7 +1,0 @@
-PfATP4 is a sodium pump found in the membrane of the malaria parasite. A number of promising antimalarial compounds, with distinct and diverse chemical structures, have been found to be active in an ion regulation assay, which was developed by Kiaran Kirk's lab at the ANU. A number of publications have indicated that this pump is an important new target for malaria medicines. It seems that PfATP4 active compounds disrupt the pump and cause the rapid influx of Na<sup>+</sup> into the parasite, leading to its demise. The structure of PfATP4 is not known. Simulations, based on docking of PfATP4 actives, have used a homology model developed by Joseph DeRisi's laboratory.
-
-A number of Series 4 compounds have been evaluated in the Kirk PfATP4 assay with the [results](https://github.com/OpenSourceMalaria/Series4/wiki/Mechanism-of-Action%3A-Possible-PfATP4-Activity-Deduced-from-Parasite-Ion-Regulation-Assays) showing correlation between PfATP4 activity and _in vitro_ potency, implicating this as the potential mechanism of action for the series.
-
-
-
-The OSM consortium needs a predictive model for _in vitro_ potency _vs._ PfATP4 activity to assist in the design and synthesis of new Series 4 compounds and to help others working on other compound series.
