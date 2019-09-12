@@ -1,1 +1,1 @@
-Round 2 of the predictive modelling competition was launched in 2019.
+Round 2 of the predictive modelling competition was launched in 2019. This subsequent round was made possible by a grant from the Artificial Intelligence and Augmented Intelligence for Automated Investigations for Scientific Discovery (AI3SD+) network, funded via the EPSRC in the UK. The text of the research proposal is [available](https://github.com/OpenSourceMalaria/Series4_PredictiveModel/issues/2).
