@@ -15,6 +15,6 @@ The end goal was for the entrants to use their models to rank the compounds from
 
 <img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Round%201%20Results.png" align="centre" height="100%" width="100%"> </img>
 
-**Figure 1: Summary of correct top 20 rankings from each entrant.**
+**Figure 1: Summary of correct top 20 rankings from each entrant.** (A) 11 <I>Pf</I>ATP4 active compounds from the MMV Malaria Box. (B) Structures of the correctly predicted actives.
 
 In a similar manner to Murray's original model, while the ones created during this competition were able to predict a small number of active compounds correctly, the models were still not highly predictive. Encouragingly, the success of the competition was demonstrated with six new solutions from the community that were based on different approaches, with all entrants working openly and all data being shared.
