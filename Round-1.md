@@ -13,7 +13,7 @@ By the end of the competition, six entrants had developed and submitted models. 
 
 The end goal was for the entrants to use their models to rank the compounds from the [MMV Pathogen Box](https://www.mmv.org/mmv-open/pathogen-box/about-pathogen-box) from most to least active. The top twenty active compounds from these rankings were evaluated by a judging panel, who compared the predicted compounds against unreleased experimental data obtained by the Kirk lab. In doing so, two models (created by Ho-Leung Ng and James McCulloch) were identified to have correctly predicted two active compounds in their top twenty rankings and one active compound just outside their top twenty (Figure 1). The competition [concluded](https://github.com/OpenSourceMalaria/OSM_To_Do_List/issues/538) with a tie for first place and both participants were awarded $500.
 
-<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Round%201%20Results.png" align="centre" height="60%" width="60%"> </img>
+<img src="https://raw.githubusercontent.com/OpenSourceMalaria/Series4_PredictiveModel/master/Wiki%20Files/Round%201%20Results.png" align="centre" height="70%" width="70%"> </img>
 
 **Figure 1: Summary of correct top 20 rankings from each entrant.**
 
